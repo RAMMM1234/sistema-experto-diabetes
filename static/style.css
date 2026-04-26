@@ -1,0 +1,341 @@
+/* Paleta de colores profesional: Azul médico y gris suave */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #34495e;
+    --accent-color: #27ae60;
+    --background-light: #f4f7f6;
+    --text-main: #333;
+    --border-radius: 12px;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--background-light);
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    max-width: 550px;
+    margin: 40px auto;
+    border-radius: var(--border-radius);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-top: 8px solid var(--primary-color);
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.intro {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+/* Estilos de Formulario */
+.pregunta {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+select {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #dfe6e9;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #fff;
+    transition: border-color 0.3s;
+    cursor: pointer;
+}
+
+select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.1s;
+    box-shadow: 0 4px 6px rgba(39, 174, 96, 0.2);
+}
+
+button:hover {
+    background: #219150;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+/* --- ESTILOS DE LA VENTANA MODAL (HISTORIAL) --- */
+
+.modal {
+    display: none; /* Oculta por defecto */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5); /* Fondo oscuro */
+    backdrop-filter: blur(4px); /* Desenfoque de fondo moderno */
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 85%;
+    max-width: 500px;
+    max-height: 75vh;
+    overflow-y: auto;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    position: relative;
+    animation: slideDown 0.3s ease-out;
+}
+
+/* Animación de entrada */
+@keyframes slideDown {
+    from { transform: translateY(-30px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close-button {
+    color: #95a5a6;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-button:hover {
+    color: #e74c3c;
+}
+
+/* Botón específico para abrir el historial */
+#btnAbrirHistorial {
+    background: var(--secondary-color);
+    width: auto;
+    padding: 12px 30px;
+    font-size: 16px;
+}
+
+#btnAbrirHistorial:hover {
+    background: var(--primary-color);
+}
+
+.resultado-box {
+    margin-top: 30px;
+}
+
+:root {
+    --primary: #1a73e8;
+    --text-dark: #202124;
+    --bg-gray: #f8f9fa;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--bg-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* --- ESTILO ELITE SISTEMA EXPERTO DIABETES --- */
+
+.login-body {
+    background: linear-gradient(135deg, #1a2a6c 0%, #2c3e50 100%); 
+    margin: 0;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    min-height: 100vh;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efecto de red futurista de fondo */
+.glass-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 25px 25px;
+    z-index: 1;
+}
+
+.main-wrapper {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    width: 100%;
+    max-width: 460px; /* Ancho ideal para la tarjeta */
+}
+
+.expert-card {
+    background: #ffffff;
+    padding: 50px 40px;
+    border-radius: 30px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.status-badge {
+    background: #f0fdf4;
+    color: #166534;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.pulse {
+    width: 8px; height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    animation: pulse-ring 1.5s infinite;
+}
+
+@keyframes pulse-ring {
+    0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+    70% { box-shadow: 0 0 0 8px rgba(34, 197, 94, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+
+.main-logo {
+    font-size: 80px !important;
+    color: #1e3a8a; /* Azul médico */
+    margin-bottom: 10px;
+}
+
+.card-content h1 {
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.card-content h1 span {
+    color: #10b981; /* Verde diabetes/salud */
+    font-weight: 300;
+    font-size: 24px;
+    display: block;
+    margin-top: 5px;
+}
+
+.subtitle {
+    color: #64748b;
+    font-size: 15px;
+    margin: 15px 0 35px;
+}
+
+/* Caja de características */
+.feature-grid {
+    background: #f8fafc;
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 35px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-accent {
+    font-size: 24px !important;
+    color: #1e3a8a;
+    background: white;
+    padding: 10px;
+    border-radius: 14px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.feature-item h3 {
+    margin: 0; font-size: 14px; color: #1e293b; font-weight: 700;
+}
+
+.feature-item p {
+    margin: 0; font-size: 12px; color: #64748b;
+}
+
+/* BOTÓN DE INICIO PROFESIONAL */
+.btn-primary-pro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #10b981;
+    color: #ffffff !important;
+    text-decoration: none;
+    padding: 18px 0;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(16, 185, 129, 0.2);
+}
+
+.btn-primary-pro:hover {
+    background: #059669;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(16, 185, 129, 0.3);
+}
+
+.card-footer {
+    margin-top: 35px;
+    border-top: 1px solid #f1f5f9;
+    padding-top: 20px;
+}
+
+.card-footer span {
+    font-size: 10px;
+    color: #cbd5e1;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+

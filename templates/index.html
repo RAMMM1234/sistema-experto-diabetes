@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Experto - Evaluación de Diagnóstico</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <header style="text-align: center; margin-top: 20px; margin-bottom: 40px; padding-bottom: 25px; border-bottom: 1px solid #e1e8ed;">
+        <div style="margin-bottom: 15px;">
+            <svg width="55" height="55" viewBox="0 0 24 24" fill="none" stroke="#1a2a6c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path>
+                <rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect>
+                <path d="M12 11h4"></path>
+                <path d="M12 16h4"></path>
+                <path d="M8 11h.01"></path>
+                <path d="M8 16h.01"></path>
+            </svg>
+        </div>
+        <h1 style="font-size: 32px; color: #2c3e50; font-weight: 700; margin: 0 0 12px 0; font-family: sans-serif;">
+            Evaluación de Diagnóstico de Diabetes
+        </h1>
+        <p style="font-size: 17px; color: #7f8c8d; max-width: 520px; margin: 0 auto; line-height: 1.5; font-family: sans-serif;">
+            Este sistema le proporcionará una orientación preliminar basada en sus síntomas actuales. 
+            Por favor, seleccione la opción que mejor describa su estado.
+        </p>
+    </header>
+
+    <form id="formulario">
+        <div class="pregunta">
+            <label>¿Siente mucha sed constantemente?</label>
+            <select name="sed_excesiva">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <label>¿Orina con frecuencia durante el día o la noche?</label>
+            <select name="orina_frecuente">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <label>¿Se siente cansado sin motivo aparente?</label>
+            <select name="cansancio">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <label>¿Ha notado visión borrosa recientemente?</label>
+            <select name="vision_borrosa">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <label>¿Ha tenido una pérdida de peso inexplicable?</label>
+            <select name="perdida_peso">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <div class="pregunta">
+            <label>¿Tiene antecedentes familiares de diabetes?</label>
+            <select name="herencia">
+                <option value="false">No</option>
+                <option value="true">Sí</option>
+            </select>
+        </div>
+
+        <button type="submit" style="background-color: #27ae60; font-weight: 700; font-size: 18px; padding: 15px; cursor: pointer; color: white; border: none; border-radius: 8px; width: 100%;">
+            Realizar Evaluación
+        </button>
+    </form>
+
+    <div id="resultado" class="resultado-box"></div>
+
+    <div style="text-align: center; margin-top: 30px; border-top: 1px solid #eee; padding-top: 20px;">
+        <button type="button" id="btnAbrirHistorial" style="background: #34495e; color: white; border: none; border-radius: 5px; cursor: pointer; width: auto; padding: 10px 30px;">
+            Ver historial de evaluaciones
+        </button>
+    </div>
+</div>
+
+<div id="modalHistorial" class="modal">
+    <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2 style="color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; font-size: 28px;">
+            📊 Historial de evaluaciones
+        </h2>
+        <ul id="listaHistorial" style="list-style: none; padding: 0;"></ul>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
